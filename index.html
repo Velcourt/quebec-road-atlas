@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quebec Road Atlas 2027 companion</title>
+<meta name="description" content="Companion website for the Quebec Road Atlas 2027: find your page by GPS, plan a trip, download routes and practise with flashcards. Works offline.">
+<meta name="theme-color" content="#B91C4B">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/map"><b>Quebec</b> Road Atlas <span>2027</span></a>
+  <span id="net" class="net" role="status"></span>
+</header>
+<main id="main" tabindex="-1">
+  <section id="v-map" class="view" aria-label="Map">
+    <canvas id="cv" aria-label="Map of Quebec with atlas page boxes. Use the Find tab for a text search."></canvas>
+    <div class="chips" id="chips" role="group" aria-label="Show on the map"></div>
+    <div class="mapbtns">
+      <button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button>
+    </div>
+    <button id="loc" class="loc">Which page am I on?</button>
+    <div id="sheet" class="sheet" hidden></div>
+  </section>
+  <section id="v-find" class="view pad" hidden></section>
+  <section id="v-trip" class="view pad" hidden></section>
+  <section id="v-drives" class="view pad" hidden></section>
+  <section id="v-cards" class="view pad" hidden></section>
+  <section id="v-more" class="view pad" hidden></section>
+</main>
+<nav class="tabs" aria-label="Sections">
+  <a href="#/map" data-v="map"><svg viewBox="0 0 24 24"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5zM9 4v13.5M15 6.5V20"/></svg>Map</a>
+  <a href="#/find" data-v="find"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Find</a>
+  <a href="#/trip" data-v="trip"><svg viewBox="0 0 24 24"><circle cx="6" cy="18.5" r="2.5"/><circle cx="18" cy="5.5" r="2.5"/><path d="M8.5 18.5H15a3.3 3.3 0 0 0 0-6.6H9a3.2 3.2 0 0 1 0-6.4h6.5"/></svg>Trip</a>
+  <a href="#/drives" data-v="drives"><svg viewBox="0 0 24 24"><path d="M8 3 4 21M16 3l4 18M12 4v3M12 10.5v3M12 17v3"/></svg>Drives</a>
+  <a href="#/cards" data-v="cards"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-3"/></svg>Cards</a>
+  <a href="#/more" data-v="more"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>More</a>
+</nav>
+<script src="app.js"></script>
+</body>
+</html>
